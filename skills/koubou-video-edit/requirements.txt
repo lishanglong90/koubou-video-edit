@@ -1,0 +1,8 @@
+# 在 Python 3.12.3 的全新虚拟环境里，测的就是这几个版本。这几个版本能装的是 Python 3.12 到 3.14
+numpy==2.5.3
+scipy==1.18.1
+opencv-python-headless==5.0.0.93
+Pillow==13.0.0
+soundfile==0.14.0
+onnxruntime==1.29.0
+sherpa-onnx==2.0.4
