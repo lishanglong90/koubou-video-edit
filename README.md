@@ -4,6 +4,8 @@
 
 *A Claude skill plus Python scripts that turn a recorded talking-head video (mainly Chinese speech) into a finished 1080x1920 vertical clip: transcription, retake and dead-air finding, noise reduction, bilingual subtitles, web-page cards with highlighter marks, sample-based music, covers and a self-check before delivery. The docs are in Chinese. Tested on Ubuntu 24.04 x86_64 only. The original code, docs and picture are MIT-licensed; third-party tools, models and recordings keep their own terms.*
 
+Li Shanglong is a creator with 16 million followers on WeChat Channels. He runs a one-person company and has distilled the AI editing workflow he uses himself into this open-source skill for vertical talking-head videos.
+
 ![竖屏的三种画面和竖封面](docs/layout.jpg)
 
 图里的小机器人、网页和字幕都是示例，用代码画的。封面只抠出了头，是抠图模型没认全这个卡通身子。
